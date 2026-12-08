@@ -1,0 +1,8 @@
+# Mac tracking file
+.DS_Store
+
+# Node modules
+node_modules/
+
+# Build directory
+dist/
